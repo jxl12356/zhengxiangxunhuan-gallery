@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>作品详情 · 正向循环 AI 创造力作品馆</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="index.html">
+      <svg class="brand-mark" viewBox="0 0 32 32" fill="none">
+        <circle cx="16" cy="16" r="12" stroke="#202321" stroke-width="3"/>
+        <path d="M16 4 A12 12 0 0 1 28 16" stroke="#C96F2E" stroke-width="3" stroke-linecap="round"/>
+        <path d="M24 8 L28 16 L19 16" fill="#C96F2E"/>
+        <circle cx="16" cy="16" r="4" fill="#C96F2E"/>
+      </svg>
+      <span>正向循环<span class="brand-sub">作品馆</span></span>
+    </a>
+    <button class="nav-toggle" aria-label="打开菜单">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav class="nav-links">
+      <a href="index.html">首页</a>
+      <a href="works.html">全部作品</a>
+      <a href="index.html#about">关于我们</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <div class="detail-top">
+    <a class="back-link" href="works.html">← 返回全部作品</a>
+  </div>
+
+  <section class="detail-head">
+    <div>
+      <h1 id="detail-title">作品名称</h1>
+      <div class="detail-meta">
+        <span class="cat-tag" id="detail-tag">分类</span>
+        <span id="detail-student"></span>
+        <span class="sep">|</span>
+        <span id="detail-date"></span>
+      </div>
+      <p class="detail-desc" id="detail-desc"></p>
+    </div>
+  </section>
+
+  <!-- 作品体验区 -->
+  <section class="experience">
+    <div class="exp-frame">
+      <div class="exp-bar">
+        <span class="exp-title"><span class="livedot"></span><span id="crumb-title">作品体验区</span> · 可直接操作</span>
+        <span class="exp-actions">
+          <button class="demo-btn" id="exp-expand" style="color:#f2f1ec;background:transparent;border-color:rgba(255,255,255,.25)">放大体验区</button>
+          <button class="demo-btn" id="fs-btn" style="color:#f2f1ec;background:transparent;border-color:rgba(255,255,255,.25)">全屏体验</button>
+        </span>
+      </div>
+      <div class="exp-stage" id="exp-stage"></div>
+    </div>
+  </section>
+
+  <!-- 创作故事（有内容才展示） -->
+  <section class="section story-section" id="story-section" style="padding-top:34px">
+    <div class="story-card">
+      <h2><span class="no">STORY</span>创作故事</h2>
+      <span class="story-label">创作初衷</span>
+      <p id="story-text"></p>
+    </div>
+  </section>
+
+  <!-- 相关作品 -->
+  <section class="section" style="padding-top:20px">
+    <div class="section-head">
+      <h2 class="section-title"><span class="no">MORE</span>继续逛逛</h2>
+      <a class="section-more" href="works.html">全部作品 →</a>
+    </div>
+    <div class="related-grid" id="related-grid"></div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-copy" style="padding-top:26px">正向循环 AI 创造力作品馆 · 视觉原型 V1 · 学生作品均经老师审核后发布</div>
+</footer>
+
+<script src="js/data.js"></script>
+<script src="js/render.js"></script>
+<script src="js/detail.js"></script>
+</body>
+</html>

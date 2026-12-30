@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>全部作品 · 正向循环 AI 创造力作品馆</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="index.html">
+      <svg class="brand-mark" viewBox="0 0 32 32" fill="none">
+        <circle cx="16" cy="16" r="12" stroke="#202321" stroke-width="3"/>
+        <path d="M16 4 A12 12 0 0 1 28 16" stroke="#C96F2E" stroke-width="3" stroke-linecap="round"/>
+        <path d="M24 8 L28 16 L19 16" fill="#C96F2E"/>
+        <circle cx="16" cy="16" r="4" fill="#C96F2E"/>
+      </svg>
+      <span>正向循环<span class="brand-sub">作品馆</span></span>
+    </a>
+    <button class="nav-toggle" aria-label="打开菜单">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav class="nav-links">
+      <a href="index.html">首页</a>
+      <a href="works.html" class="active">全部作品</a>
+      <a href="index.html#about">关于我们</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <section class="page-head">
+    <h1>全部作品</h1>
+    <p class="lede">这里陈列着孩子们完成并发布的所有作品。每件都经过老师审核，点开就能直接体验。</p>
+  </section>
+
+  <div class="works-toolbar">
+    <div class="filter-pills" id="filter-pills"></div>
+    <div class="search-box">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+      <input type="search" id="search-input" placeholder="搜作品名或小作者名…">
+    </div>
+  </div>
+
+  <p class="works-count" id="works-count"></p>
+
+  <section class="section" style="padding-top:0">
+    <div class="card-grid" id="works-grid"></div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-copy" style="padding-top:26px">正向循环 AI 创造力作品馆 · 视觉原型 V1 · 学生作品均经老师审核后发布</div>
+</footer>
+
+<script src="js/data.js"></script>
+<script src="js/render.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
