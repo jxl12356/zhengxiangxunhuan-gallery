@@ -1,4 +1,4 @@
-/* 正向循环 AI 创造力作品馆 —— 作品详情页与模拟体验区（仅用于视觉原型） */
+/* 正向循环 AI 创造力作品馆 —— 作品详情页与模拟体验区（模拟数据） */
 
 (function () {
 
@@ -121,7 +121,7 @@
     if (e.key === "Escape" && stage.classList.contains("pseudo-fs")) exitFS();
   });
 
-  /* 原型测试辅助：detail.html?id=xxx&exp=1 直接放大，&fs=1 直接触发全屏 */
+  /* 调试辅助：detail.html?id=xxx&exp=1 直接放大，&fs=1 直接触发全屏 */
   if (params.get("exp") === "1") {
     stage.classList.add("expanded");
     if (expandBtn) expandBtn.textContent = "收起体验区";
@@ -376,7 +376,7 @@
       wrap.appendChild(el("p", "demo-score", "选个颜色，开始你的大作"));
       wrap.appendChild(tools);
       wrap.appendChild(canvas);
-      wrap.appendChild(el("p", "demo-tip", "这是学生阿哲的原型演示，正式版还能保存作品"));
+      wrap.appendChild(el("p", "demo-tip", "画好的大作可以截屏保存下来"));
     },
 
     /* —— 天气穿搭助手 —— */
@@ -570,7 +570,7 @@
         '<p class="sd-title">' + escapeHTML(work.title) + '</p>' +
         '<p class="sd-sub">' + escapeHTML(work.desc) + '</p>' +
         '<div class="sd-scene">' + coverSVG(work) + '</div>' +
-        '<p class="sd-note">模拟运行画面 · 正式发布后可完整在线体验</p>';
+        '<p class="sd-note">作品预览画面</p>';
       wrap.appendChild(box);
     }
   };

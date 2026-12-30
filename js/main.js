@@ -1,4 +1,4 @@
-/* 正向循环 AI 创造力作品馆 —— 首页与列表页逻辑（仅用于视觉原型） */
+/* 正向循环 AI 创造力作品馆 —— 首页与列表页逻辑（模拟数据） */
 
 /* 移动端导航折叠 */
 document.addEventListener("DOMContentLoaded", function () {
