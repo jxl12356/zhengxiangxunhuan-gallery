@@ -212,6 +212,9 @@ input, textarea, select { font-family: inherit; }
 .page-head h1 { font-size: 34px; font-weight: 800; letter-spacing: 1px; }
 .page-head .lede { margin-top: 10px; color: var(--ink-soft); font-size: 15.5px; max-width: 42em; }
 
+/* 演示数据标识条 */
+.demo-note { background: #FBF3DF; color: #8A6D2E; text-align: center; font-size: 13px; padding: 9px 16px; border-bottom: 1px solid #EFE5C8; letter-spacing: .5px; }
+
 .works-toolbar {
   margin: 26px 0 8px; display: flex; align-items: center; justify-content: space-between;
   gap: 18px; flex-wrap: wrap;
